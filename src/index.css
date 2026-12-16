@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/*
+  Optional system dark mode (section 8). Not an acceptance gate.
+  Cairo and Tajawal stay unchosen, so the type uses installed system fonts only.
+  No font is loaded from the network.
+*/
+:root {
+  color-scheme: light dark;
+  --app-bg: #ffffff;
+  --app-surface: #ffffff;
+  --app-text: #171717;
+  --app-muted: #404040;
+  --app-line: #d4d4d4;
+  --app-fill: #171717;
+  --app-on-fill: #ffffff;
+  --app-shade: rgb(23 23 23 / 40%);
+  font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --app-bg: #121212;
+    --app-surface: #1e1e1e;
+    --app-text: #f5f5f5;
+    --app-muted: #d4d4d4;
+    --app-line: #525252;
+    --app-fill: #f5f5f5;
+    --app-on-fill: #121212;
+    --app-shade: rgb(0 0 0 / 60%);
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+.screen {
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+.surface {
+  background: var(--app-surface);
+  color: var(--app-text);
+}
+
+.muted {
+  color: var(--app-muted);
+}
+
+.line {
+  border-color: var(--app-line);
+}
+
+.fill {
+  background: var(--app-fill);
+  color: var(--app-on-fill);
+}
+
+.shade {
+  background: var(--app-shade);
+}
+
+.field {
+  min-height: 44px;
+  border: 1px solid var(--app-line);
+  background: var(--app-surface);
+  color: var(--app-text);
+}
+
+.amount {
+  font-variant-numeric: tabular-nums;
+}
